@@ -1,8 +1,8 @@
 {
   "project": "SHIF-A AI",
   "lastUpdated": "2026-11-29",
-  "updateStatus": "2026-11-29-0805-morning-run",
-  "note": "Checked 2026-11-29 08:05-08:37 IST. India YouTube trending and How-to charts showed broad entertainment, family, beauty and gift topics, not a directly relevant SHIF-A creator-tool breakout; these are video-popularity snapshots, not exact search-query time series. Official YouTube Help confirms Hindi automatic captions can be available on Shorts, recommends reviewing machine output, and documents timed subtitle-file upload in YouTube Studio. A recent competitor article covers adding Hindi subtitles to YouTube videos. This supports topical relevance and an existing-guide content gap, not search volume or rising trend. All exact-query trend directions remain unverified.",
+  "updateStatus": "2026-11-29-1700-evening-review",
+  "note": "Evening review checked 2026-11-29 at 17:00 IST. Videosi's 2026-11-29 AI-video trend roundup reports 74 new trends and 521 live entries for the week, including 'Mentalist AI Edit' marked spreading and added 2026-11-29. This is third-party social-video trend coverage, not exact search-query demand or SHIF-A ranking data. The existing 'AI video prompt kaise likhe' candidate remains low-priority and social/editorial only because SHIF-A Prompt Builder drafts text prompts and does not generate or render video. No new SEO keyword was added; exact query trend directions remain unverified. Metricool exposed only a non-SHIF-A brand, vidIQ returned no connected channels (0 credits used), and no SHIF-A GA4/Search Console selection or product signup/customer endpoint was available in this evening review.",
   "keywords": [
     {
       "keyword": "Hindi video editor",
@@ -137,16 +137,16 @@
       "language": "hi",
       "intent": "informational how-to",
       "targetPage": "index.html#promptStudio",
-      "source": "Current India Google Trends and YouTube How-to chart checks did not show a directly relevant prompt-writing trend. Retain only as an educational/social idea because SHIF-A's Prompt Builder drafts text prompts; it does not generate video.",
+      "source": "Evening check of Videosi's AI video trends page for 2026-11-29 lists 'Mentalist AI Edit' as spreading and added on 2026-11-29. This is a social-video editorial signal only, not evidence of search demand for this exact phrase. Keep this keyword low-priority and social/editorial only because SHIF-A Prompt Builder drafts text prompts; it does not generate or render video.",
       "sourceUrl": "https://trends.google.com/trending?geo=IN&hl=hi",
-      "checkedAt": "2026-11-28",
-      "trend": "No matching creator-tool signal in the reviewed public trend snapshots; exact phrase demand unverified.",
+      "checkedAt": "2026-11-29",
+      "trend": "A third-party AI-video trend list reports 'Mentalist AI Edit' as spreading in the week to 2026-11-29; exact query demand and time-series direction remain unverified.",
       "priority": "low",
-      "evidenceType": "current public trend exclusion check plus verified prompt-builder product fit; no exact search demand",
-      "editorialCaveat": "Describe prompt drafting only; do not claim SHIF-A generates video.",
+      "evidenceType": "third-party social trend listing plus verified Prompt Builder text-only product fit; no exact search-demand evidence",
+      "editorialCaveat": "Use only as a prompt-writing tutorial idea; state that SHIF-A drafts text prompts and does not generate/render video.",
       "fitCheckedAt": "2026-11-28",
-      "trendDirection": "unverified; keep as low-priority social/editorial candidate only",
-      "trendSourceUrl": "https://digitalcreators.jp/en/youtuberanking/trending/india/india-howto/"
+      "trendDirection": "social-video trend signal only; exact search-query direction unverified",
+      "trendSourceUrl": "https://videosi.io/trending/2026-11-29"
     },
     {
       "keyword": "free thumbnail maker",
