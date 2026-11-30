@@ -1,8 +1,8 @@
 {
   "project": "SHIF-A AI",
   "lastUpdated": "2026-11-30",
-  "updateStatus": "2026-11-30-0800-morning-research",
-  "note": "Morning research checked 2026-11-30. Latest available India Shorts chart is a video-popularity/view-velocity source last updated 2026-11-29, not a search-query report; surfaced examples were music/entertainment. Official YouTube Help confirms Hindi automatic captions for Shorts, warns that machine captions need review, and documents subtitle-file upload. Recent competitor pages/channels show Hindi caption and AI-editing tutorial coverage, but do not establish exact search volume or rising queries. Ten existing records were refreshed; no new keyword was added because no exact SHIF-A-relevant search-demand signal was verified. All exact keyword trend directions remain unverified. SHIF-A's Prompt Builder is text-only and does not generate/render video.",
+  "updateStatus": "2026-11-30-1656-evening-review",
+  "note": "Morning research and drafts were already recorded on 2026-11-30. Evening review checked at 16:56 IST: the current India Shorts chart is a view-velocity/popularity snapshot (24 Shorts; 6 new since Nov 29; fastest 13.2M views/day; median 652.4K), with visible leaders in music/film entertainment. The India How-to & Style chart snapshot as of 13:12 IST showed broad family/DIY/lifestyle topics, not a clear SHIF-A creator-tool breakout. These are video-popularity charts, not exact search-query data. YouTube Studio's official Trends tab can expose audience-specific top searches and Shorts content gaps over 28 days once the SHIF-A channel is connected. No exact SHIF-A-relevant search-demand trend was verified; no new keyword was added. The AI-tools directory candidates rely on older broad-category evidence and remain unverified. SHIF-A's Prompt Builder drafts text prompts only; it does not generate or render video.",
   "keywords": [
     {
       "keyword": "Hindi video editor",
@@ -23,14 +23,14 @@
       "language": "hi",
       "intent": "informational how-to",
       "targetPage": "guide-hindi-shorts.html",
-      "source": "Latest available India YouTube Shorts velocity snapshot checked 2026-11-30; source page last updated 2026-11-29. The chart ranks videos by view velocity, not search queries. Surfaced examples were music/entertainment; no exact creator-tool query or keyword time series is provided.",
+      "source": "India YouTube Shorts popularity chart checked 2026-11-30: 24 Shorts, 6 new since Nov 29; fastest reported at 13.2M views/day and median 652.4K. Visible leaders include music and film/entertainment titles. This is a view-velocity chart, not a search-query series; exact keyword demand remains unverified.",
       "sourceUrl": "https://www.veedio.co/trending/youtube-shorts/country/india",
       "checkedAt": "2026-11-30",
-      "trend": "Latest available India Shorts chart is a video-view-velocity snapshot, not a search-query series; surfaced examples are music/entertainment. No exact creator-tool query trend is established.",
+      "trend": "Current India Shorts chart shows high video-view velocity but visible leaders are music/entertainment; it does not measure this exact query or creator-tool search demand.",
       "priority": "high",
-      "evidenceType": "current public Shorts-popularity context plus existing page fit; no exact query-demand evidence",
+      "evidenceType": "current public Shorts popularity context plus existing page fit; exact query demand unverified",
       "trendSourceUrl": "https://www.veedio.co/trending/youtube-shorts/country/india",
-      "trendDirection": "unverified; popularity chart is not a keyword search time series",
+      "trendDirection": "unverified; video-popularity/view-velocity data is not a keyword search time series",
       "fitCheckedAt": "2026-11-30"
     },
     {
@@ -52,14 +52,14 @@
       "language": "en",
       "intent": "transactional",
       "targetPage": "split-video-into-multiple-clips.html",
-      "source": "Latest available India YouTube Shorts velocity snapshot checked 2026-11-30; source page last updated 2026-11-29. The chart ranks videos by view velocity, not search queries. Surfaced examples were music/entertainment; no exact creator-tool query or keyword time series is provided.",
+      "source": "India YouTube Shorts popularity chart checked 2026-11-30: 24 Shorts, 6 new since Nov 29; fastest reported at 13.2M views/day and median 652.4K. Visible leaders include music and film/entertainment titles. This is a view-velocity chart, not a search-query series; exact keyword demand remains unverified.",
       "checkedAt": "2026-11-30",
-      "trend": "Latest available India Shorts chart is a video-view-velocity snapshot, not a search-query series; surfaced examples are music/entertainment. No exact creator-tool query trend is established.",
+      "trend": "Current India Shorts chart shows high video-view velocity but visible leaders are music/entertainment; it does not measure this exact query or creator-tool search demand.",
       "priority": "high",
       "fitCheckedAt": "2026-11-30",
-      "evidenceType": "current public Shorts-popularity context plus product/page fit; no exact query-demand evidence",
+      "evidenceType": "current public Shorts popularity context plus existing page fit; exact query demand unverified",
       "sourceUrl": "https://www.veedio.co/trending/youtube-shorts/country/india",
-      "trendDirection": "unverified; popularity chart is not a keyword search time series",
+      "trendDirection": "unverified; video-popularity/view-velocity data is not a keyword search time series",
       "trendSourceUrl": "https://www.veedio.co/trending/youtube-shorts/country/india"
     },
     {
@@ -67,29 +67,29 @@
       "language": "hi",
       "intent": "informational",
       "targetPage": "guide-hindi-shorts.html",
-      "source": "Latest available India YouTube Shorts velocity snapshot checked 2026-11-30; source page last updated 2026-11-29. The chart ranks videos by view velocity, not search queries. Surfaced examples were music/entertainment; no exact creator-tool query or keyword time series is provided.",
+      "source": "India YouTube Shorts popularity chart checked 2026-11-30: 24 Shorts, 6 new since Nov 29; fastest reported at 13.2M views/day and median 652.4K. Visible leaders include music and film/entertainment titles. This is a view-velocity chart, not a search-query series; exact keyword demand remains unverified.",
       "checkedAt": "2026-11-30",
-      "trend": "Latest available India Shorts chart is a video-view-velocity snapshot, not a search-query series; surfaced examples are music/entertainment. No exact creator-tool query trend is established.",
+      "trend": "Current India Shorts chart shows high video-view velocity but visible leaders are music/entertainment; it does not measure this exact query or creator-tool search demand.",
       "priority": "high",
       "fitCheckedAt": "2026-11-30",
-      "evidenceType": "current public Shorts-popularity context plus existing page fit; no exact query-demand evidence",
+      "evidenceType": "current public Shorts popularity context plus existing page fit; exact query demand unverified",
       "sourceUrl": "https://www.veedio.co/trending/youtube-shorts/country/india",
       "trendSourceUrl": "https://www.veedio.co/trending/youtube-shorts/country/india",
-      "trendDirection": "unverified; popularity chart is not a keyword search time series"
+      "trendDirection": "unverified; video-popularity/view-velocity data is not a keyword search time series"
     },
     {
       "keyword": "YouTube Shorts maker",
       "language": "en",
       "intent": "transactional",
       "targetPage": "index.html",
-      "source": "Latest available India YouTube Shorts velocity snapshot checked 2026-11-30; source page last updated 2026-11-29. The chart ranks videos by view velocity, not search queries. Surfaced examples were music/entertainment; no exact creator-tool query or keyword time series is provided.",
+      "source": "India YouTube Shorts popularity chart checked 2026-11-30: 24 Shorts, 6 new since Nov 29; fastest reported at 13.2M views/day and median 652.4K. Visible leaders include music and film/entertainment titles. This is a view-velocity chart, not a search-query series; exact keyword demand remains unverified.",
       "checkedAt": "2026-11-30",
-      "trend": "Latest available India Shorts chart is a video-view-velocity snapshot, not a search-query series; surfaced examples are music/entertainment. No exact creator-tool query trend is established.",
+      "trend": "Current India Shorts chart shows high video-view velocity but visible leaders are music/entertainment; it does not measure this exact query or creator-tool search demand.",
       "priority": "high",
       "fitCheckedAt": "2026-11-30",
-      "evidenceType": "current public Shorts-popularity context plus product/page fit; no exact query-demand evidence",
+      "evidenceType": "current public Shorts popularity context plus existing page fit; exact query demand unverified",
       "sourceUrl": "https://www.veedio.co/trending/youtube-shorts/country/india",
-      "trendDirection": "unverified; popularity chart is not a keyword search time series",
+      "trendDirection": "unverified; video-popularity/view-velocity data is not a keyword search time series",
       "trendSourceUrl": "https://www.veedio.co/trending/youtube-shorts/country/india"
     },
     {
@@ -184,14 +184,14 @@
       "language": "hi",
       "intent": "informational how-to",
       "targetPage": "guide-youtube-thumbnail.html",
-      "source": "Pre Tutorials India YouTube autocomplete sample, published 2026-10-25: 10,781 unique phrases across 30 marketing-related seed topics; 'kaise' appeared 965 times vs 'how to' 380. This is topic-level language evidence, not this exact phrase's volume. The study included thumbnail among its seed topics, but does not publish this exact phrase's demand. Current public India trend checks did not establish a thumbnail-related breakout.",
-      "sourceUrl": "https://pretutorials.com/blog/how-india-searches-youtube-hinglish-data",
-      "checkedAt": "2026-11-28",
-      "trend": "No related creator-tool term appeared in the reviewed India last-24-hour trending topics or India How-to chart sample; exact phrase demand and time-series direction remain unverified.",
+      "source": "India YouTube How-to & Style chart checked 2026-11-30 (snapshot as of 13:12 IST): visible leading topics were family/DIY/lifestyle rather than video-thumbnail tutorials. This is a video-popularity chart, not a search-query report; exact phrase demand remains unverified.",
+      "sourceUrl": "https://digitalcreators.jp/en/youtuberanking/trending/india/india-howto/",
+      "checkedAt": "2026-11-30",
+      "trend": "The reviewed India How-to & Style chart did not show a clear thumbnail/video-editing breakout among visible leading entries; exact search demand is unknown.",
       "priority": "medium",
-      "evidenceType": "topic-level language pattern and existing page-fit; exact phrase demand unverified",
-      "trendSourceUrl": "https://trends.google.com/trending?geo=IN&hl=hi",
-      "trendDirection": "unverified; public trend charts are not an exact query time series",
+      "evidenceType": "current category-level video popularity context plus existing page fit; exact phrase demand unverified",
+      "trendSourceUrl": "https://digitalcreators.jp/en/youtuberanking/trending/india/india-howto/",
+      "trendDirection": "unverified; category video chart does not establish exact keyword search direction",
       "fitCheckedAt": "2026-11-28"
     },
     {
@@ -522,22 +522,89 @@
     "signupsCustomers": "No SHIF-A product-analytics endpoint available in the accessible free connected sources; unavailable, not zero."
   },
   "eveningReview": {
-    "checkedAt": "2026-11-28T17:01:23+05:30",
-    "metricsStatus": "unavailable-not-zero",
-    "metricool": "Only unrelated 'Ishqwala scene' brand returned; no SHIF-A views, reach or clicks available.",
-    "vidiq": "No connected YouTube channels returned; no SHIF-A views, subscribers or video analytics. 0 credits used for channel lookup.",
-    "googleAnalytics": "Not queried under the no-paid-tools/services restriction; last verified 27 Nov, no selected SHIF-A GA4 property.",
-    "searchConsole": "Not queried under the no-paid-tools/services restriction; last verified 27 Nov, no selected SHIF-A Search Console site.",
-    "signupsCustomers": "Unavailable; no SHIF-A product analytics endpoint in accessible free connected sources.",
-    "topPerformingContent": "Not determinable because no SHIF-A-owned channel analytics were available.",
-    "missingDrafts": "None; the morning report contains 2 Shorts, 2 Reels, 2 Facebook posts, 3 Pinterest Pins and 1 SEO article.",
-    "communityEngagement": "15-minute checklist present; no comments or replies sent because SHIF-A-owned social accounts were not verified.",
-    "keywordMap": "27 records retained; 0 duplicates; 0 missing required fields. No exact SHIF-A search-demand keyword added in the evening review. Existing trendDirection values remain unverified where no exact query time series exists.",
-    "trendCheck": "Veedio India Shorts chart checked 17:01 IST and Digital Creators India How-to & Style snapshot (28 Nov 13:10 IST) reviewed; both are public-video popularity charts, not exact search-query reports. No directly relevant creator-tool breakout was identified.",
-    "seoChanges": "No additional evening page edits. Morning guide-hindi-shorts.html and guide-hindi-subtitles.html updates remain; title, meta description, canonical and H1 remained unchanged in the targeted comparison against main.",
-    "targetedTests": "Passed: 27 keyword records, 0 duplicates, 0 missing required fields, all 7 unique mapped target HTML paths exist, both new guide sections present, title/meta/canonical/H1 unchanged on the two edited pages, and draft counts 2/2/2/3/1 plus community checklist.",
-    "ci": "No GitHub Actions runs returned for the branch; latest checked commit had total_count 0 status checks. Full CI not verified.",
-    "toolManager": "Growth Manager reads the static keyword JSON and has no persistent task-status write endpoint. Last verified 27 Nov, Supabase clipx-ai-studio project was inactive and database inaccessible; no task states changed.",
-    "nextPlanDate": "2026-11-29"
+    "checkedAt": "2026-11-30T16:56:56+05:30",
+    "status": "completed-before-17:00-target",
+    "trendSources": [
+      {
+        "source": "Veedio India YouTube Shorts popularity chart",
+        "url": "https://www.veedio.co/trending/youtube-shorts/country/india",
+        "checkedDate": "2026-11-30",
+        "observation": "24 Shorts; 6 new since Nov 29; fastest 13.2M views/day; median 652.4K. Visible leading titles include music and film/entertainment.",
+        "limitation": "View-velocity/popularity data, not exact search-query demand."
+      },
+      {
+        "source": "Digital Creators India YouTube How-to & Style chart",
+        "url": "https://digitalcreators.jp/en/youtuberanking/trending/india/india-howto/",
+        "checkedDate": "2026-11-30",
+        "snapshotTime": "13:12 IST",
+        "observation": "Visible leading entries include family, DIY and lifestyle content; no clear SHIF-A video-editing or thumbnail breakout in the visible leaders.",
+        "limitation": "Category-level video popularity, not keyword search data."
+      },
+      {
+        "source": "YouTube Studio Trends tab documentation",
+        "url": "https://support.google.com/youtubecreatorstudio/answer/11962757?co=GENIE.Platform%3DAndroid&hl=en-in",
+        "checkedDate": "2026-11-30",
+        "observation": "Official help says Trends can show audience top searches over 28 days and Shorts content gaps.",
+        "limitation": "Requires access to the intended channel/audience; no SHIF-A channel was connected in vidIQ."
+      },
+      {
+        "source": "Reddit self-reported Hindi Shorts sample",
+        "url": "https://www.reddit.com/r/NewTubers/comments/1y91vdt/i_pulled_data_on_168_hindi_youtube_shorts_to_see/",
+        "checkedDate": "2026-11-30",
+        "observation": "A user-reported sample of 168 Shorts suggests shorter titles may have higher median views in that sample.",
+        "limitation": "Small, self-selected and uncontrolled sample; not causal and not search-demand evidence. Not used to change SEO targeting."
+      }
+    ],
+    "keywordMap": {
+      "records": 28,
+      "added": 0,
+      "rechecked": 5,
+      "duplicates": 0,
+      "missingRequiredFields": 0,
+      "exactSearchDemand": "unverified",
+      "staleCandidates": [
+        "AI tools India",
+        "AI tools directory: older broad-category secondary evidence; do not treat as current rising keywords",
+        "video aspect ratio for Shorts and YouTube: last checked 2026-11-28; recheck before prioritising"
+      ]
+    },
+    "analytics": {
+      "vidIQ": {
+        "connectedYouTubeChannels": 0,
+        "connectedSocialAccounts": 0,
+        "creditsUsed": 0
+      },
+      "googleAnalytics": "No fresh report retrieved; the current daily report records no selected SHIF-A GA4 property.",
+      "searchConsole": "No fresh report retrieved; only the stored 2026-10-07 to 2026-11-03 observation is available (2 clicks, 5 impressions, 40% CTR, average position 5.2; query rows heavily privacy-filtered).",
+      "metricool": "No fresh SHIF-A analytics retrieved in this pass; the previous 2026-11-29 check did not confirm an SHIF-A-owned brand.",
+      "signupsCustomers": "Unavailable; no SHIF-A product-analytics endpoint was available in the verified free connected sources.",
+      "topPerformingContent": "Not determinable without SHIF-A-owned channel or social analytics.",
+      "status": "unavailable-not-zero"
+    },
+    "content": {
+      "shorts": 2,
+      "reels": 2,
+      "facebookPosts": 2,
+      "pinterestPins": 3,
+      "seoArticles": 1,
+      "missingDrafts": 0,
+      "communityChecklistMinutes": 15,
+      "postsPublished": 0
+    },
+    "seo": {
+      "eveningPageChanges": 0,
+      "reason": "No exact query evidence justified additional title, meta description, H1, canonical or page-copy changes. Existing morning Prompt Builder CTA accuracy clarification remains."
+    },
+    "toolManager": {
+      "taskStatusWritesSupported": false,
+      "reason": "scripts/shif-a-growth-manager.js only verifies Owner session, fetches the static JSON keyword map and renders it; no persistent task-status write operation is present."
+    },
+    "ci": {
+      "commitChecked": "738ac16c8fcf2beae4009d050d524584d1b169cf",
+      "workflowRuns": 0,
+      "statusChecks": 0,
+      "fullCi": "not run"
+    },
+    "nextPlanDate": "2026-12-01"
   }
 }
