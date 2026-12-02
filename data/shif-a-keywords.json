@@ -1,8 +1,8 @@
 {
   "project": "SHIF-A AI",
   "lastUpdated": "2026-12-02",
-  "updateStatus": "2026-12-02-0801-morning-research",
-  "note": "Morning research checked 2026-12-02 at 08:01 IST. The India YouTube How-to & Style chart snapshot (01:52 IST) showed broad pencil/family/music topics, with no clear creator-editing or thumbnail-tool breakout among visible leaders; this is video popularity, not keyword search demand. A third-party India trend snapshot (01:33 IST) showed entertainment, public-affairs, transport and finance topics, not a visible SHIF-A tool phrase; it is a partial sample, not a complete search dataset. Recent Hindi creator tutorials provide editorial coverage only. Official YouTube Help confirms Hindi automatic captions are available for Shorts and recommends reviewing machine-generated text; the subtitle help page documents timed-file upload. No exact SHIF-A keyword volume, ranking or query time series was available. One new page-fit candidate, 'split video into multiple clips', was mapped to an existing guide; 17 existing records were refreshed; two broad AI-tools candidates were downgraded to low priority because their prior source was historical and did not isolate the exact phrases. SHIF-A Prompt Studio drafts text prompts only and does not generate or render video. YouTube Studio Trends is the preferred first-party source for audience top searches and Shorts content gaps once the intended channel is connected.",
+  "updateStatus": "2026-12-02-1701-evening-review",
+  "note": "Morning research checked 2026-12-02 at 08:01 IST. The India YouTube How-to & Style chart snapshot (01:52 IST) showed broad pencil/family/music topics, with no clear creator-editing or thumbnail-tool breakout among visible leaders; this is video popularity, not keyword search demand. A third-party India trend snapshot (01:33 IST) showed entertainment, public-affairs, transport and finance topics, not a visible SHIF-A tool phrase; it is a partial sample, not a complete search dataset. Recent Hindi creator tutorials provide editorial coverage only. Official YouTube Help confirms Hindi automatic captions are available for Shorts and recommends reviewing machine-generated text; the subtitle help page documents timed-file upload. No exact SHIF-A keyword volume, ranking or query time series was available. One new page-fit candidate, 'split video into multiple clips', was mapped to an existing guide; 17 existing records were refreshed; two broad AI-tools candidates were downgraded to low priority because their prior source was historical and did not isolate the exact phrases. SHIF-A Prompt Studio drafts text prompts only and does not generate or render video. YouTube Studio Trends is the preferred first-party source for audience top searches and Shorts content gaps once the intended channel is connected. Evening review checked 2026-12-02 at 17:01 IST. Official Google Trends India Past 24 hours view showed visible high-interest queries around Michael Caine, Warren Buffett, football, cricket, politics and finance; none of the visible top results directly matched SHIF-A's current editing or prompt-writing features. The visible Google Trends page is a live snapshot, not an SHIF-A keyword report. The latest available India YouTube How-to & Style chart snapshot was updated 2026-12-02 at 10:19 IST and listed 50 videos; visible leaders were a pencil-themed video, family content, a song Short and a projector Short. No clear video-editor or subtitle-tool breakout appeared among visible leaders. This is video popularity, not exact keyword-search demand. No new keyword or priority change was justified. The 29-record map has 23 records mapped to seven existing HTML pages and six records explicitly excluded because no matching active SHIF-A feature/page is confirmed. All seven actual mapped page paths were fetched successfully.",
   "keywords": [
     {
       "keyword": "Hindi video editor",
@@ -542,89 +542,38 @@
     "signupsCustomers": "No SHIF-A product-analytics endpoint available in the accessible free connected sources; unavailable, not zero."
   },
   "eveningReview": {
-    "checkedAt": "2026-11-30T16:56:56+05:30",
-    "status": "completed-before-17:00-target",
-    "trendSources": [
+    "checkedAt": "2026-12-02T17:01:18+05:30",
+    "sources": [
       {
-        "source": "Veedio India YouTube Shorts popularity chart",
-        "url": "https://www.veedio.co/trending/youtube-shorts/country/india",
-        "checkedDate": "2026-11-30",
-        "observation": "24 Shorts; 6 new since Nov 29; fastest 13.2M views/day; median 652.4K. Visible leading titles include music and film/entertainment.",
-        "limitation": "View-velocity/popularity data, not exact search-query demand."
+        "name": "Google Trends India — Trending now, past 24 hours",
+        "url": "https://trends.google.com/trending?geo=in&hl=en-in",
+        "checkedAt": "2026-12-02 17:01 IST",
+        "finding": "Visible top trends included entertainment, finance, sports and public-affairs queries; no visible exact query directly matched SHIF-A's active video editing, subtitle, clip-splitting or prompt-drafting features.",
+        "interpretation": "Current broad search context only; not a SHIF-A-specific keyword report."
       },
       {
-        "source": "Digital Creators India YouTube How-to & Style chart",
+        "name": "Digital Creators — India YouTube Trending, How-to & Style",
         "url": "https://digitalcreators.jp/en/youtuberanking/trending/india/india-howto/",
-        "checkedDate": "2026-11-30",
-        "snapshotTime": "13:12 IST",
-        "observation": "Visible leading entries include family, DIY and lifestyle content; no clear SHIF-A video-editing or thumbnail breakout in the visible leaders.",
-        "limitation": "Category-level video popularity, not keyword search data."
+        "sourceSnapshot": "2026-12-02 10:19 IST",
+        "finding": "50 videos in the category; visible leaders included a pencil-themed video, family content, a song Short and a projector Short. No clear editor or subtitle-tool breakout among visible leaders.",
+        "interpretation": "Video popularity chart, not exact search-query demand."
       },
       {
-        "source": "YouTube Studio Trends tab documentation",
-        "url": "https://support.google.com/youtubecreatorstudio/answer/11962757?co=GENIE.Platform%3DAndroid&hl=en-in",
-        "checkedDate": "2026-11-30",
-        "observation": "Official help says Trends can show audience top searches over 28 days and Shorts content gaps.",
-        "limitation": "Requires access to the intended channel/audience; no SHIF-A channel was connected in vidIQ."
-      },
-      {
-        "source": "Reddit self-reported Hindi Shorts sample",
-        "url": "https://www.reddit.com/r/NewTubers/comments/1y91vdt/i_pulled_data_on_168_hindi_youtube_shorts_to_see/",
-        "checkedDate": "2026-11-30",
-        "observation": "A user-reported sample of 168 Shorts suggests shorter titles may have higher median views in that sample.",
-        "limitation": "Small, self-selected and uncontrolled sample; not causal and not search-demand evidence. Not used to change SEO targeting."
+        "name": "Rajan Editz — public creator channel",
+        "url": "https://www.youtube.com/channel/UCtRewoQj-aUnsOtSekckRUg",
+        "checkedAt": "2026-12-02 17:01 IST",
+        "finding": "Recent uploads include AI editing and prompt-tutorial themes.",
+        "interpretation": "Editorial coverage signal only; not evidence of rising search volume."
       }
     ],
-    "keywordMap": {
-      "records": 28,
-      "added": 0,
-      "rechecked": 5,
-      "duplicates": 0,
-      "missingRequiredFields": 0,
-      "exactSearchDemand": "unverified",
-      "staleCandidates": [
-        "AI tools India",
-        "AI tools directory: older broad-category secondary evidence; do not treat as current rising keywords",
-        "video aspect ratio for Shorts and YouTube: last checked 2026-11-28; recheck before prioritising"
-      ]
-    },
-    "analytics": {
-      "vidIQ": {
-        "connectedYouTubeChannels": 0,
-        "connectedSocialAccounts": 0,
-        "creditsUsed": 0
-      },
-      "googleAnalytics": "No fresh report retrieved; the current daily report records no selected SHIF-A GA4 property.",
-      "searchConsole": "No fresh report retrieved; only the stored 2026-10-07 to 2026-11-03 observation is available (2 clicks, 5 impressions, 40% CTR, average position 5.2; query rows heavily privacy-filtered).",
-      "metricool": "No fresh SHIF-A analytics retrieved in this pass; the previous 2026-11-29 check did not confirm an SHIF-A-owned brand.",
-      "signupsCustomers": "Unavailable; no SHIF-A product-analytics endpoint was available in the verified free connected sources.",
-      "topPerformingContent": "Not determinable without SHIF-A-owned channel or social analytics.",
-      "status": "unavailable-not-zero"
-    },
-    "content": {
-      "shorts": 2,
-      "reels": 2,
-      "facebookPosts": 2,
-      "pinterestPins": 3,
-      "seoArticles": 1,
-      "missingDrafts": 0,
-      "communityChecklistMinutes": 15,
-      "postsPublished": 0
-    },
-    "seo": {
-      "eveningPageChanges": 0,
-      "reason": "No exact query evidence justified additional title, meta description, H1, canonical or page-copy changes. Existing morning Prompt Builder CTA accuracy clarification remains."
-    },
-    "toolManager": {
-      "taskStatusWritesSupported": false,
-      "reason": "scripts/shif-a-growth-manager.js only verifies Owner session, fetches the static JSON keyword map and renders it; no persistent task-status write operation is present."
-    },
-    "ci": {
-      "commitChecked": "738ac16c8fcf2beae4009d050d524584d1b169cf",
-      "workflowRuns": 0,
-      "statusChecks": 0,
-      "fullCi": "not run"
-    },
-    "nextPlanDate": "2026-12-01"
+    "decision": "No new keyword or priority change. Keep exact query trend direction unverified until first-party Search Console or YouTube Studio Trends data is available.",
+    "mapAudit": {
+      "totalRecords": 29,
+      "mappedRecords": 23,
+      "uniqueExistingPagePaths": 7,
+      "excludedRecords": 6,
+      "duplicateCount": 0,
+      "missingRequiredFields": 0
+    }
   }
 }
