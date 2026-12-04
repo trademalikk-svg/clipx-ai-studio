@@ -1,7 +1,7 @@
 {
   "project": "SHIF-A AI",
   "lastUpdated": "2026-12-04",
-  "updateStatus": "2026-12-04-0801-morning-research",
+  "updateStatus": "2026-12-04-1703-evening-review",
   "note": "Checked 2026-12-04 at 08:01 IST. YouTube Help confirms Hindi automatic captions for Shorts/long-form and UTF-8 SRT support; a recent Hindi editing channel shows AI/Reels tutorial coverage. These are workflow/editorial signals, not exact-query search demand. Five existing caption/prompt records refreshed; no new keyword added because no defensible exact-query growth evidence was found. Trend directions remain unverified. No search volume or rankings invented.",
   "keywords": [
     {
@@ -542,77 +542,38 @@
     "signupsCustomers": "No SHIF-A product-analytics endpoint available in the accessible free connected sources; unavailable, not zero."
   },
   "eveningReview": {
-    "checkedAt": "2026-12-03T16:58:00+05:30",
+    "checkedAt": "2026-12-04T17:03:00+05:30",
     "sources": [
       {
         "name": "Google Trends India — Trending Now, past 24 hours",
-        "url": "https://trends.google.com/trending?geo=IN",
-        "checkedAt": "2026-12-03T16:58:00+05:30",
-        "finding": "Visible major trends were football and cricket queries including Real Sociedad vs Real Madrid, Punjab vs Mumbai and Barcelona vs Atlético. No visible query directly matched SHIF-A's active editing, subtitle, clip-splitting or prompt-drafting features.",
-        "interpretation": "Broad current trend context only; no SHIF-A keyword demand established."
+        "sourceUrl": "https://trends.google.co.in/trending?geo=IN",
+        "checkedAt": "2026-12-04T17:03:00+05:30",
+        "finding": "Visible leading topics included nepal vs italy, madan mitra, and jsw combat suv.",
+        "interpretation": "Broad current search trends; none has a natural, verified fit to SHIF-A's active product features. No keyword added."
       },
       {
-        "name": "Veedio — India YouTube Shorts How-to & Style",
-        "url": "https://www.veedio.co/trending/youtube-shorts/country/india/howto-and-style",
-        "checkedAt": "2026-12-03T16:58:00+05:30",
-        "sourceSnapshot": "2026-12-02",
-        "finding": "Latest accessible snapshot showed broad DIY/family/music content and no clear editing-tool breakout.",
-        "interpretation": "One-day-old video-popularity chart, not exact search-query demand."
+        "name": "Veedio — India YouTube Shorts",
+        "sourceUrl": "https://www.veedio.co/trending/youtube-shorts/country/india",
+        "checkedAt": "2026-12-04T17:03:00+05:30",
+        "finding": "The 4 Dec chart listed 21 Shorts; visible leaders were entertainment, film and music.",
+        "interpretation": "Public video popularity/view velocity, not exact keyword search demand."
       },
       {
-        "name": "Viral Editing Hindi — public YouTube channel",
-        "url": "https://www.youtube.com/channel/UC0MI5JyBlG-nSsW2pgj4jxw",
-        "checkedAt": "2026-12-03T16:58:00+05:30",
-        "finding": "Recent-video sample includes AI/Reels editing tutorials.",
-        "interpretation": "Editorial coverage only; not a keyword trend or search-volume source."
+        "name": "Digital Creators — India YouTube How-to & Style",
+        "sourceUrl": "https://digitalcreators.jp/en/youtuberanking/trending/india/india-howto/",
+        "checkedAt": "2026-12-04T17:03:00+05:30",
+        "finding": "The 4 Dec 16:08 snapshot showed broad personalization and meme-style videos among visible leaders; no clear SHIF-A creator-tool breakout.",
+        "interpretation": "Category video popularity, not SHIF-A keyword demand."
       },
       {
-        "name": "YouTube Help — automatic captions",
-        "url": "https://support.google.com/youtube/answer/6373554",
-        "checkedAt": "2026-12-03T16:58:00+05:30",
-        "finding": "Hindi automatic captions are supported for long-form videos and Shorts; YouTube advises reviewing machine-generated captions.",
-        "interpretation": "Official workflow accuracy evidence, not search demand."
-      },
-      {
-        "name": "YouTube Help — supported subtitle files",
-        "url": "https://support.google.com/youtube/answer/2734698",
-        "checkedAt": "2026-12-03T16:58:00+05:30",
-        "finding": "SRT is listed as a supported basic subtitle format.",
-        "interpretation": "Official workflow evidence, not search demand."
+        "name": "YouTube Studio Help — Explore trends",
+        "sourceUrl": "https://support.google.com/youtubecreatorstudio/answer/11962757",
+        "checkedAt": "2026-12-04T17:03:00+05:30",
+        "finding": "Official Trends tab can surface audience top searches, breakout videos and Shorts content gaps.",
+        "limitation": "SHIF-A's own YouTube channel is not connected; no channel-specific searches available."
       }
     ],
-    "decision": "No new keyword or priority change. No exact-query growth evidence relevant to SHIF-A was found. Existing trendDirection fields remain unverified where no search time series exists.",
-    "mapAudit": {
-      "totalRecords": 29,
-      "duplicateCount": 0,
-      "missingRequiredFields": 0,
-      "newKeywords": 0,
-      "priorityChanges": 0
-    },
-    "analyticsAvailability": {
-      "vidIQ": "No connected YouTube channels returned for the authenticated account; 0 credits used. No SHIF-A channel analytics.",
-      "metricool": "Only the unrelated Ishqwala scene brand was returned; excluded from SHIF-A metrics.",
-      "ga4": "Not queried through a paid/subscription-gated analytics service; no accessible SHIF-A property data verified.",
-      "searchConsole": "Not queried through a paid/subscription-gated analytics service; no fresh SHIF-A query metrics available.",
-      "signupsCustomers": "No accessible SHIF-A product-analytics endpoint. Unavailable, not zero.",
-      "viewsReachClicks": "Unavailable; no confirmed SHIF-A-owned analytics source."
-    },
-    "repository": {
-      "comparedFrom": "shif-a-organic-growth-2026-12-02",
-      "comparedTo": "shif-a-organic-growth-2026-12-03",
-      "aheadBy": 3,
-      "behindBy": 0,
-      "changedFiles": [
-        "data/shif-a-keywords.json",
-        "growth-manager.html",
-        "growth/daily/2026-12-03.md"
-      ],
-      "latestMorningCommit": "f75f9f9c5a1a678d5baebb543d9ff808e5633d83",
-      "statusChecks": 0,
-      "fullCI": "not run",
-      "mainAheadBy": 68,
-      "mainBehindBy": 0
-    },
+    "decision": "No new keywords or priority changes. Current broad trends are unrelated to SHIF-A's active features; exact-query trend direction remains unverified.",
     "contentAudit": {
       "youtubeShorts": 2,
       "instagramReels": 2,
@@ -623,6 +584,26 @@
       "missingDrafts": 0,
       "published": 0
     },
-    "nextPlan": "2026-12-04: recheck existing Shorts, Hindi subtitle, split-video and prompt-writing candidates; use first-party YouTube Studio Trends/Search Console only if accessible without paid services; no SEO changes without exact-query evidence."
+    "analyticsAvailability": {
+      "vidIQ": "No connected SHIF-A YouTube channel; 0 credits used.",
+      "metricool": "Only an unrelated brand was previously returned; excluded from SHIF-A reporting.",
+      "ga4": "No accessible SHIF-A property metrics.",
+      "searchConsole": "No fresh SHIF-A query metrics.",
+      "signupsCustomers": "No accessible SHIF-A product analytics endpoint.",
+      "viewsReachClicks": "Unavailable, not zero; no top-performing content can be identified."
+    },
+    "repository": {
+      "comparedFrom": "shif-a-organic-growth-2026-12-03",
+      "comparedTo": "shif-a-organic-growth-2026-12-04",
+      "cumulativeMainAheadBy": 74,
+      "cumulativeMainBehindBy": 0,
+      "morningCommit": "61ad5d7b3b4454b77bf08137f2b203fead50111e",
+      "pushWorkflowRuns": 0,
+      "statusChecks": 0,
+      "fullCI": "not run",
+      "note": "Cumulative main-to-branch comparison contains 17 changed files, including previously edited public HTML pages; review full cumulative diff before merge."
+    },
+    "spend": 0,
+    "publication": "No social publication, PR merge or deployment."
   }
 }
