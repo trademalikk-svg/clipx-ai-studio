@@ -1,8 +1,8 @@
 {
   "project": "SHIF-A AI",
-  "lastUpdated": "2026-12-04",
-  "updateStatus": "2026-12-04-1703-evening-review",
-  "note": "Checked 2026-12-04 at 08:01 IST. YouTube Help confirms Hindi automatic captions for Shorts/long-form and UTF-8 SRT support; a recent Hindi editing channel shows AI/Reels tutorial coverage. These are workflow/editorial signals, not exact-query search demand. Five existing caption/prompt records refreshed; no new keyword added because no defensible exact-query growth evidence was found. Trend directions remain unverified. No search volume or rankings invented.",
+  "lastUpdated": "2026-12-05",
+  "updateStatus": "2026-12-05-0800-morning-review",
+  "note": "Checked 2026-12-05 at 07:56 IST. Five existing Hindi Shorts/subtitle keyword records refreshed against current India YouTube category snapshots and official YouTube caption guidance. No new keyword added: public trend snapshots did not show a relevant SHIF-A creator-tool breakout and do not measure exact query demand. Trend direction remains unverified; no volume/rankings invented.",
   "keywords": [
     {
       "keyword": "Hindi video editor",
@@ -24,15 +24,15 @@
       "language": "hi",
       "intent": "informational how-to",
       "targetPage": "guide-hindi-shorts.html",
-      "source": "Checked 2026-12-03. Latest available India How-to & Style Shorts chart snapshot was updated 2026-12-02 and showed broad DIY/family/music content, not a clear video-editing-tool breakout. This is category video popularity, not exact keyword demand. Existing Hindi Shorts guide was verified in the repository.",
-      "sourceUrl": "https://www.veedio.co/trending/youtube-shorts/country/india/howto-and-style",
-      "checkedAt": "2026-12-03",
-      "trend": "No clear editing-tool breakout in latest available category snapshot; exact phrase demand remains unverified.",
+      "source": "Checked 2026-12-05 07:56 IST. India YouTube How-to & Style chart snapshot at 04:16 IST listed 50 videos; visible leaders were broad personalization, meme, family and DIY topics, not video-editor or creator-tool tutorials. A separate India Shorts chart refreshed 2026-12-04 showed entertainment/film/music leaders. These are video popularity charts, not exact keyword search data. Exact phrase demand and direction remain unverified. Official YouTube Help confirms Hindi automatic captions on Shorts and long-form videos and recommends reviewing recognition errors.",
+      "sourceUrl": "https://support.google.com/youtube/answer/6373554?hl=en",
+      "checkedAt": "2026-12-05",
+      "trend": "No directly relevant creator-tool breakout in latest available India category snapshots; exact-query demand remains unverified.",
       "priority": "high",
-      "evidenceType": "latest available category chart plus verified existing page fit; exact query demand unverified",
+      "evidenceType": "official YouTube workflow documentation plus dated India video-popularity snapshots; exact-query search demand unverified",
       "trendSourceUrl": "https://digitalcreators.jp/en/youtuberanking/trending/india/india-howto/",
-      "trendDirection": "unverified; category popularity is not an exact-query search time series",
-      "fitCheckedAt": "2026-12-03"
+      "trendDirection": "unverified; video popularity charts and official workflow documentation do not establish exact keyword search direction",
+      "fitCheckedAt": "2026-12-05"
     },
     {
       "keyword": "online video editor",
@@ -69,15 +69,15 @@
       "language": "hi",
       "intent": "informational",
       "targetPage": "guide-hindi-shorts.html",
-      "source": "Checked 2026-12-03. Latest available India How-to & Style Shorts chart snapshot was updated 2026-12-02; visible topics were broad DIY/family/music rather than editing tools. Chart popularity does not measure this exact Hindi query. Existing Hindi Shorts guide is present.",
-      "checkedAt": "2026-12-03",
-      "trend": "No exact-query trend evidence; page fit remains relevant.",
+      "source": "Checked 2026-12-05 07:56 IST. India YouTube How-to & Style chart snapshot at 04:16 IST listed 50 videos; visible leaders were broad personalization, meme, family and DIY topics, not video-editor or creator-tool tutorials. A separate India Shorts chart refreshed 2026-12-04 showed entertainment/film/music leaders. These are video popularity charts, not exact keyword search data. Exact phrase demand and direction remain unverified. Official YouTube Help confirms Hindi automatic captions on Shorts and long-form videos and recommends reviewing recognition errors.",
+      "checkedAt": "2026-12-05",
+      "trend": "No directly relevant creator-tool breakout in latest available India category snapshots; exact-query demand remains unverified.",
       "priority": "high",
-      "fitCheckedAt": "2026-12-03",
-      "evidenceType": "existing page fit plus latest available category chart; no exact-query demand data",
-      "sourceUrl": "https://www.veedio.co/trending/youtube-shorts/country/india/howto-and-style",
+      "fitCheckedAt": "2026-12-05",
+      "evidenceType": "official YouTube workflow documentation plus dated India video-popularity snapshots; exact-query search demand unverified",
+      "sourceUrl": "https://support.google.com/youtube/answer/6373554?hl=en",
       "trendSourceUrl": "https://digitalcreators.jp/en/youtuberanking/trending/india/india-howto/",
-      "trendDirection": "unverified"
+      "trendDirection": "unverified; video popularity charts and official workflow documentation do not establish exact keyword search direction"
     },
     {
       "keyword": "YouTube Shorts maker",
@@ -175,15 +175,15 @@
       "language": "hi",
       "intent": "informational",
       "targetPage": "guide-hindi-subtitles.html",
-      "source": "Checked 2026-12-04. YouTube Help confirms Hindi automatic captions are supported for Shorts and long-form videos and recommends reviewing machine-generated captions; YouTube also supports UTF-8 SRT subtitle files. A recent public Hindi editing channel shows AI/Reels editing tutorial coverage. These sources verify workflow relevance and editorial coverage, not exact keyword demand.",
-      "checkedAt": "2026-12-04",
-      "trend": "Official platform documentation confirms the task and workflow; no exact phrase search-growth evidence is available.",
+      "source": "Checked 2026-12-05 07:56 IST. India YouTube How-to & Style chart snapshot at 04:16 IST listed 50 videos; visible leaders were broad personalization, meme, family and DIY topics, not video-editor or creator-tool tutorials. A separate India Shorts chart refreshed 2026-12-04 showed entertainment/film/music leaders. These are video popularity charts, not exact keyword search data. Exact phrase demand and direction remain unverified. Official YouTube Help confirms Hindi automatic captions on Shorts and long-form videos and recommends reviewing recognition errors.",
+      "checkedAt": "2026-12-05",
+      "trend": "No directly relevant creator-tool breakout in latest available India category snapshots; exact-query demand remains unverified.",
       "priority": "medium",
-      "fitCheckedAt": "2026-12-04",
-      "evidenceType": "official YouTube workflow documentation plus small public competitor-content sample; exact-query demand unverified",
+      "fitCheckedAt": "2026-12-05",
+      "evidenceType": "official YouTube workflow documentation plus dated India video-popularity snapshots; exact-query search demand unverified",
       "sourceUrl": "https://support.google.com/youtube/answer/6373554?hl=en",
-      "trendDirection": "unverified; official workflow documentation and editorial examples do not establish exact-query search direction",
-      "trendSourceUrl": "https://support.google.com/youtube/answer/2734698?hl=en"
+      "trendDirection": "unverified; video popularity charts and official workflow documentation do not establish exact keyword search direction",
+      "trendSourceUrl": "https://digitalcreators.jp/en/youtuberanking/trending/india/india-howto/"
     },
     {
       "keyword": "YouTube thumbnail kaise banaye",
@@ -264,15 +264,15 @@
       "language": "hi",
       "intent": "informational how-to",
       "targetPage": "guide-hindi-subtitles.html",
-      "source": "Checked 2026-12-03. YouTube Help documents caption/subtitle workflows and recommends reviewing automatic captions. The official documentation supports educational accuracy; it does not establish exact Hindi query demand.",
-      "sourceUrl": "https://support.google.com/youtube/answer/2734796",
-      "checkedAt": "2026-12-03",
-      "trend": "Workflow relevance confirmed; exact-query trend unverified.",
+      "source": "Checked 2026-12-05 07:56 IST. India YouTube How-to & Style chart snapshot at 04:16 IST listed 50 videos; visible leaders were broad personalization, meme, family and DIY topics, not video-editor or creator-tool tutorials. A separate India Shorts chart refreshed 2026-12-04 showed entertainment/film/music leaders. These are video popularity charts, not exact keyword search data. Exact phrase demand and direction remain unverified. Official YouTube Help confirms Hindi automatic captions on Shorts and long-form videos and recommends reviewing recognition errors.",
+      "sourceUrl": "https://support.google.com/youtube/answer/6373554?hl=en",
+      "checkedAt": "2026-12-05",
+      "trend": "No directly relevant creator-tool breakout in latest available India category snapshots; exact-query demand remains unverified.",
       "priority": "low",
-      "evidenceType": "official product documentation; not search-demand evidence",
-      "trendSourceUrl": "https://support.google.com/youtube/answer/2734796?hl=en",
-      "trendDirection": "unverified",
-      "fitCheckedAt": "2026-12-03"
+      "evidenceType": "official YouTube workflow documentation plus dated India video-popularity snapshots; exact-query search demand unverified",
+      "trendSourceUrl": "https://digitalcreators.jp/en/youtuberanking/trending/india/india-howto/",
+      "trendDirection": "unverified; video popularity charts and official workflow documentation do not establish exact keyword search direction",
+      "fitCheckedAt": "2026-12-05"
     },
     {
       "keyword": "AI cartoon video generator",
@@ -388,15 +388,15 @@
       "language": "en",
       "intent": "informational",
       "targetPage": "guide-hindi-subtitles.html",
-      "source": "Checked 2026-12-04. YouTube Help confirms Hindi automatic captions are supported for Shorts and long-form videos and recommends reviewing machine-generated captions; YouTube also supports UTF-8 SRT subtitle files. A recent public Hindi editing channel shows AI/Reels editing tutorial coverage. These sources verify workflow relevance and editorial coverage, not exact keyword demand.",
-      "checkedAt": "2026-12-04",
-      "trend": "Official feature/workflow relevance confirmed; search trend unverified.",
+      "source": "Checked 2026-12-05 07:56 IST. India YouTube How-to & Style chart snapshot at 04:16 IST listed 50 videos; visible leaders were broad personalization, meme, family and DIY topics, not video-editor or creator-tool tutorials. A separate India Shorts chart refreshed 2026-12-04 showed entertainment/film/music leaders. These are video popularity charts, not exact keyword search data. Exact phrase demand and direction remain unverified. Official YouTube Help confirms Hindi automatic captions on Shorts and long-form videos and recommends reviewing recognition errors.",
+      "checkedAt": "2026-12-05",
+      "trend": "No directly relevant creator-tool breakout in latest available India category snapshots; exact-query demand remains unverified.",
       "priority": "low",
-      "fitCheckedAt": "2026-12-04",
-      "evidenceType": "official YouTube workflow documentation plus small public competitor-content sample; exact-query demand unverified",
+      "fitCheckedAt": "2026-12-05",
+      "evidenceType": "official YouTube workflow documentation plus dated India video-popularity snapshots; exact-query search demand unverified",
       "sourceUrl": "https://support.google.com/youtube/answer/6373554?hl=en",
-      "trendSourceUrl": "https://support.google.com/youtube/answer/2734698?hl=en",
-      "trendDirection": "unverified; official workflow documentation and editorial examples do not establish exact-query search direction",
+      "trendSourceUrl": "https://digitalcreators.jp/en/youtuberanking/trending/india/india-howto/",
+      "trendDirection": "unverified; video popularity charts and official workflow documentation do not establish exact keyword search direction",
       "editorialCaveat": "Clearly distinguish YouTube Studio automatic captions from ClipX Caption Studio's separate transcript/SRT workflow; do not imply ClipX controls YouTube's automatic captions."
     },
     {
@@ -531,6 +531,24 @@
       "observation": "The 28 Nov 2026 13:10 IST snapshot showed 50 How-to & Style videos; visible leaders included a children's pool-safety Short, a discount/vlog Short and music/lifestyle content. The chart compares public video views and daily movement.",
       "use": "No SHIF-A keyword was added from this chart; it did not show a directly relevant creator-tool topic in the visible leaders.",
       "limitation": "Video popularity and day-over-day views do not establish search-query volume or keyword trend direction."
+    },
+    {
+      "source": "Digital Creators — India YouTube Trending How-to & Style",
+      "sourceUrl": "https://digitalcreators.jp/en/youtuberanking/trending/india/india-howto/",
+      "checkedAt": "2026-12-05T04:16:00+05:30",
+      "language": "India; English-titled chart slice",
+      "observation": "The 04:16 IST snapshot listed 50 videos; visible leaders included a year-in-review/personalization video and broad family/DIY/meme topics. No clear creator-editing tool breakout was visible.",
+      "use": "Context only; do not derive SHIF-A keyword demand or rising direction from video popularity.",
+      "limitation": "Video views and chart rank are not exact search-query volume or time-series data."
+    },
+    {
+      "source": "YouTube Help — Use automatic captioning",
+      "sourceUrl": "https://support.google.com/youtube/answer/6373554?hl=en-IN",
+      "checkedAt": "2026-12-05",
+      "language": "Hindi and other supported languages",
+      "observation": "Hindi is listed for automatic captions on Shorts and long-form videos; YouTube cautions that machine-generated captions can contain errors and should be reviewed.",
+      "use": "Support accurate Hindi captions/SRT educational content; does not prove keyword demand.",
+      "limitation": "Official workflow documentation is not search-volume or trend evidence."
     }
   ],
   "analyticsAvailability": {
