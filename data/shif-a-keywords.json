@@ -1,8 +1,8 @@
 {
   "project": "SHIF-A AI",
   "lastUpdated": "2026-12-05",
-  "updateStatus": "2026-12-05-0800-morning-review",
-  "note": "Checked 2026-12-05 at 07:56 IST. Five existing Hindi Shorts/subtitle keyword records refreshed against current India YouTube category snapshots and official YouTube caption guidance. No new keyword added: public trend snapshots did not show a relevant SHIF-A creator-tool breakout and do not measure exact query demand. Trend direction remains unverified; no volume/rankings invented.",
+  "updateStatus": "2026-12-05-1700-evening-review",
+  "note": "Checked 2026-12-05 at 07:56 IST. Five existing Hindi Shorts/subtitle keyword records refreshed against current India YouTube category snapshots and official YouTube caption guidance. No new keyword added: public trend snapshots did not show a relevant SHIF-A creator-tool breakout and do not measure exact query demand. Trend direction remains unverified; no volume/rankings invented. Evening review checked 2026-12-05 at 17:01 IST. No SHIF-A-relevant live trend signal; no new keyword or priority change. Account checks found no SHIF-A YouTube/social connection and no SHIF-A GA4 property.",
   "keywords": [
     {
       "keyword": "Hindi video editor",
@@ -549,6 +549,34 @@
       "observation": "Hindi is listed for automatic captions on Shorts and long-form videos; YouTube cautions that machine-generated captions can contain errors and should be reviewed.",
       "use": "Support accurate Hindi captions/SRT educational content; does not prove keyword demand.",
       "limitation": "Official workflow documentation is not search-volume or trend evidence."
+    },
+    {
+      "name": "Google Trends India — Past 24 hours",
+      "sourceUrl": "https://trends.google.co.in/trending?geo=IN",
+      "checkedAt": "2026-12-05T17:01:30+05:30",
+      "finding": "Visible live trends included South Africa vs Bangladesh, Al-Nassr vs Al-Qadsiah, Madan Mitra and other sports/public-affairs queries.",
+      "interpretation": "Broad search activity; no natural verified fit to SHIF-A's active video editing, subtitle or prompt-drafting features."
+    },
+    {
+      "name": "Trendoday — India daily Google Trends archive",
+      "sourceUrl": "https://trendoday.com/google-trends/in/2026/12/05",
+      "checkedAt": "2026-12-05T17:01:30+05:30",
+      "finding": "The 5 Dec archive showed Hawks vs 76ers, Jamie Raskin, कमोडिटी and संजय सिंह among sampled terms.",
+      "interpretation": "Third-party sampled trend archive; none is a suitable SHIF-A target."
+    },
+    {
+      "name": "YouTube Studio Help — Explore trends",
+      "sourceUrl": "https://support.google.com/youtubecreatorstudio/answer/11962757",
+      "checkedAt": "2026-12-05T17:01:30+05:30",
+      "finding": "Official Trends tab surfaces audience top searches, breakout videos and Shorts content gaps for the previous 28 days.",
+      "limitation": "No SHIF-A YouTube channel is connected, so channel-specific demand cannot be inspected."
+    },
+    {
+      "name": "Google India Blog — YouTube 2026 watch-along",
+      "sourceUrl": "https://blog.google/intl/en-in/products/platforms/the-great-indian-watch-along-how-shared-contexts-ruled-youtube-in-2026/",
+      "checkedAt": "2026-12-05T17:01:30+05:30",
+      "finding": "Year-end recap describes shared sports moments, film-trailer discussions and regional music as broad 2026 YouTube patterns.",
+      "interpretation": "Editorial context only; not exact search-query evidence."
     }
   ],
   "analyticsAvailability": {
@@ -560,38 +588,80 @@
     "signupsCustomers": "No SHIF-A product-analytics endpoint available in the accessible free connected sources; unavailable, not zero."
   },
   "eveningReview": {
-    "checkedAt": "2026-12-04T17:03:00+05:30",
+    "checkedAt": "2026-12-05T17:01:30+05:30",
     "sources": [
       {
-        "name": "Google Trends India — Trending Now, past 24 hours",
+        "name": "Google Trends India — Past 24 hours",
         "sourceUrl": "https://trends.google.co.in/trending?geo=IN",
-        "checkedAt": "2026-12-04T17:03:00+05:30",
-        "finding": "Visible leading topics included nepal vs italy, madan mitra, and jsw combat suv.",
-        "interpretation": "Broad current search trends; none has a natural, verified fit to SHIF-A's active product features. No keyword added."
+        "checkedAt": "2026-12-05T17:01:30+05:30",
+        "finding": "Visible live trends included South Africa vs Bangladesh, Al-Nassr vs Al-Qadsiah, Madan Mitra and other sports/public-affairs queries.",
+        "interpretation": "Broad search activity; no natural verified fit to SHIF-A's active video editing, subtitle or prompt-drafting features."
       },
       {
-        "name": "Veedio — India YouTube Shorts",
-        "sourceUrl": "https://www.veedio.co/trending/youtube-shorts/country/india",
-        "checkedAt": "2026-12-04T17:03:00+05:30",
-        "finding": "The 4 Dec chart listed 21 Shorts; visible leaders were entertainment, film and music.",
-        "interpretation": "Public video popularity/view velocity, not exact keyword search demand."
-      },
-      {
-        "name": "Digital Creators — India YouTube How-to & Style",
-        "sourceUrl": "https://digitalcreators.jp/en/youtuberanking/trending/india/india-howto/",
-        "checkedAt": "2026-12-04T17:03:00+05:30",
-        "finding": "The 4 Dec 16:08 snapshot showed broad personalization and meme-style videos among visible leaders; no clear SHIF-A creator-tool breakout.",
-        "interpretation": "Category video popularity, not SHIF-A keyword demand."
+        "name": "Trendoday — India daily Google Trends archive",
+        "sourceUrl": "https://trendoday.com/google-trends/in/2026/12/05",
+        "checkedAt": "2026-12-05T17:01:30+05:30",
+        "finding": "The 5 Dec archive showed Hawks vs 76ers, Jamie Raskin, कमोडिटी and संजय सिंह among sampled terms.",
+        "interpretation": "Third-party sampled trend archive; none is a suitable SHIF-A target."
       },
       {
         "name": "YouTube Studio Help — Explore trends",
         "sourceUrl": "https://support.google.com/youtubecreatorstudio/answer/11962757",
-        "checkedAt": "2026-12-04T17:03:00+05:30",
-        "finding": "Official Trends tab can surface audience top searches, breakout videos and Shorts content gaps.",
-        "limitation": "SHIF-A's own YouTube channel is not connected; no channel-specific searches available."
+        "checkedAt": "2026-12-05T17:01:30+05:30",
+        "finding": "Official Trends tab surfaces audience top searches, breakout videos and Shorts content gaps for the previous 28 days.",
+        "limitation": "No SHIF-A YouTube channel is connected, so channel-specific demand cannot be inspected."
+      },
+      {
+        "name": "Google India Blog — YouTube 2026 watch-along",
+        "sourceUrl": "https://blog.google/intl/en-in/products/platforms/the-great-indian-watch-along-how-shared-contexts-ruled-youtube-in-2026/",
+        "checkedAt": "2026-12-05T17:01:30+05:30",
+        "finding": "Year-end recap describes shared sports moments, film-trailer discussions and regional music as broad 2026 YouTube patterns.",
+        "interpretation": "Editorial context only; not exact search-query evidence."
       }
     ],
-    "decision": "No new keywords or priority changes. Current broad trends are unrelated to SHIF-A's active features; exact-query trend direction remains unverified.",
+    "decision": "No new keyword added and no keyword priority increased. Today's broad trending terms do not fit SHIF-A's verified features. Existing Hindi Shorts, Hindi subtitles/SRT, video splitting and prompt-writing terms remain page-fit candidates; exact search demand and trend direction remain unverified.",
+    "keywordCandidates": [
+      {
+        "keyword": "Hindi captions for YouTube Shorts",
+        "language": "Hindi/English",
+        "intent": "Informational how-to",
+        "trendDirection": "Unverified",
+        "targetPage": "guide-hindi-subtitles.html",
+        "priority": "Medium"
+      },
+      {
+        "keyword": "Hindi SRT file kaise banaye",
+        "language": "Hindi",
+        "intent": "Informational how-to",
+        "trendDirection": "Unverified",
+        "targetPage": "guide-hindi-subtitles.html",
+        "priority": "Medium"
+      },
+      {
+        "keyword": "long video se YouTube Shorts kaise banaye",
+        "language": "Hindi",
+        "intent": "Informational how-to",
+        "trendDirection": "Unverified",
+        "targetPage": "guide-hindi-shorts.html",
+        "priority": "High"
+      },
+      {
+        "keyword": "split video into multiple clips",
+        "language": "English",
+        "intent": "Informational how-to",
+        "trendDirection": "Unverified",
+        "targetPage": "split-video-into-multiple-clips.html",
+        "priority": "Medium"
+      },
+      {
+        "keyword": "AI video prompt kaise likhe",
+        "language": "Hindi",
+        "intent": "Informational how-to",
+        "trendDirection": "Unverified",
+        "targetPage": "index.html#promptStudio",
+        "priority": "Low"
+      }
+    ],
     "contentAudit": {
       "youtubeShorts": 2,
       "instagramReels": 2,
@@ -603,25 +673,16 @@
       "published": 0
     },
     "analyticsAvailability": {
-      "vidIQ": "No connected SHIF-A YouTube channel; 0 credits used.",
-      "metricool": "Only an unrelated brand was previously returned; excluded from SHIF-A reporting.",
-      "ga4": "No accessible SHIF-A property metrics.",
-      "searchConsole": "No fresh SHIF-A query metrics.",
+      "vidIQ": "Connected YouTube channel list is empty; 0 credits used.",
+      "socialAccounts": "vidIQ social account list is empty; 0 credits used.",
+      "ga4": "One GA4 account returned with two properties: generic account-named property and KAGZI. No SHIF-A property found; no SHIF-A report run.",
+      "searchConsole": "No accessible SHIF-A Search Console query data; no paid access or subscription attempted.",
       "signupsCustomers": "No accessible SHIF-A product analytics endpoint.",
-      "viewsReachClicks": "Unavailable, not zero; no top-performing content can be identified."
+      "viewsReachClicks": "Unavailable, not zero. No top-performing SHIF-A content can be identified."
     },
-    "repository": {
-      "comparedFrom": "shif-a-organic-growth-2026-12-03",
-      "comparedTo": "shif-a-organic-growth-2026-12-04",
-      "cumulativeMainAheadBy": 74,
-      "cumulativeMainBehindBy": 0,
-      "morningCommit": "61ad5d7b3b4454b77bf08137f2b203fead50111e",
-      "pushWorkflowRuns": 0,
-      "statusChecks": 0,
-      "fullCI": "not run",
-      "note": "Cumulative main-to-branch comparison contains 17 changed files, including previously edited public HTML pages; review full cumulative diff before merge."
-    },
+    "toolManager": "Growth Manager is a static repository page; no persistent task-status write capability verified. No task statuses changed.",
+    "seoDecision": "No title, meta description, H1, canonical, internal-link or public copy change: current evidence does not establish exact SHIF-A query demand. No duplicate or thin page created.",
     "spend": 0,
-    "publication": "No social publication, PR merge or deployment."
+    "publication": "No social publication, scheduling, merge, PR or deployment."
   }
 }
